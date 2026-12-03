@@ -1,0 +1,34 @@
+{
+ "title": "Planning a weekend in Pittsburgh (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "A vague first ask"
+  },
+  {
+   "say": "Plan a weekend trip for me."
+  },
+  {
+   "say": "What did you have to guess in that plan?"
+  },
+  {
+   "heading": "Giving real constraints"
+  },
+  {
+   "say": "Me and my sister, Pittsburgh, Saturday 9am to Sunday 4pm in October, about 300 dollars total not counting the hotel, we like old buildings, cheap food and one museum, and I don't like steep walks. Make it again."
+  },
+  {
+   "heading": "Marking what might change"
+  },
+  {
+   "say": "For anything that changes (opening hours, prices, tours), mark it 'check before you go' since you can't look it up for me."
+  },
+  {
+   "heading": "If it rains"
+  },
+  {
+   "say": "Saturday afternoon is now forecast heavy rain. Give a rain plan that keeps us indoors and near the same area."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
